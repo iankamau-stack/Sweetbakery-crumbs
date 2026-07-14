@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SweetCrumbs Bakery - Freshly Baked Happiness Every Day</title>
+</head>
+<body bgcolor="#FFF8F0" text="#4A2C1D">
+
+<!-- ============ 1. TOP UTILITY BAR ============ -->
+<table width="100%" cellpadding="6" cellspacing="0" border="0" bgcolor="#4A2C1D">
+<tr>
+<td align="left" width="34%"><font color="#FFFFFF" size="2" face="Arial, Helvetica, sans-serif">📍 Address: Kimathi Street, Nairobi, Kenya</font></td>
+<td align="center" width="33%"><font color="#FFFFFF" size="2" face="Arial, Helvetica, sans-serif">📞 Phone: +254 700 123 456</font></td>
+<td align="right" width="33%"><font color="#FFFFFF" size="2" face="Arial, Helvetica, sans-serif">🕒 Open Daily: 7:00 AM - 8:00 PM</font></td>
+</tr>
+</table>
+
+<!-- ============ 2. HEADER / LOGO SECTION ============ -->
+<a name="home"></a>
+<table width="100%" cellpadding="20" cellspacing="0" border="0" bgcolor="#F4C77B">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="7" color="#7A3E1D"><b>SweetCrumbs Bakery</b></font>
+<br>
+<font face="Georgia, serif" size="4" color="#8B4B2A"><i>Freshly Baked Happiness Every Day</i></font>
+</td>
+</tr>
+</table>
+
+<!-- ============ 3. NAVIGATION BAR ============ -->
+<table width="100%" cellpadding="10" cellspacing="0" border="0" bgcolor="#7A3E1D">
+<tr>
+<td align="center" width="16%"><font face="Arial" size="3" color="#FFFFFF"><b><a href="#home"><font color="#FFFFFF">Home</font></a></b></font></td>
+<td align="center" width="16%"><font face="Arial" size="3" color="#FFFFFF"><b><a href="#about"><font color="#FFFFFF">About</font></a></b></font></td>
+<td align="center" width="16%"><font face="Arial" size="3" color="#FFFFFF"><b><a href="#menu"><font color="#FFFFFF">Menu</font></a></b></font></td>
+<td align="center" width="16%"><font face="Arial" size="3" color="#FFFFFF"><b><a href="#specials"><font color="#FFFFFF">Specials</font></a></b></font></td>
+<td align="center" width="16%"><font face="Arial" size="3" color="#FFFFFF"><b><a href="#gallery"><font color="#FFFFFF">Gallery</font></a></b></font></td>
+<td align="center" width="16%"><font face="Arial" size="3" color="#FFFFFF"><b><a href="#contact"><font color="#FFFFFF">Contact</font></a></b></font></td>
+</tr>
+</table>
+
+<!-- ============ 4. HERO / BANNER SECTION ============ -->
+<table width="100%" cellpadding="30" cellspacing="0" border="0" bgcolor="#FDE8CE">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>Welcome to SweetCrumbs Bakery</b></font>
+<br><br>
+<font face="Arial" size="4" color="#4A2C1D">Handcrafted breads, cakes, and pastries baked fresh every morning right here in the heart of Nairobi. Taste the tradition in every bite.</font>
+<br><br>
+<table cellpadding="10" cellspacing="20" border="0" align="center">
+<tr>
+<td align="center" bgcolor="#7A3E1D">
+<a href="#menu"><font color="#FFFFFF" face="Arial" size="4"><b>&nbsp;&nbsp;View Menu&nbsp;&nbsp;</b></font></a>
+</td>
+<td align="center" bgcolor="#C1892F">
+<a href="#contact"><font color="#FFFFFF" face="Arial" size="4"><b>&nbsp;&nbsp;Order Today&nbsp;&nbsp;</b></font></a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- ============ 5. ANNOUNCEMENT STRIP ============ -->
+<table width="100%" cellpadding="10" cellspacing="0" border="0" bgcolor="#D94F30">
+<tr>
+<td align="center">
+<font face="Arial" size="4" color="#FFFFFF"><b>🎉 Use code SWEET10 and get 10% off all pastry orders this week! 🎉</b></font>
+</td>
+</tr>
+</table>
+
+<!-- ============ 6. ABOUT US SECTION ============ -->
+<a name="about"></a>
+<table width="100%" cellpadding="25" cellspacing="0" border="0" bgcolor="#FFF8F0">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>About Us</b></font>
+</td>
+</tr>
+<tr>
+<td align="center" width="80%">
+<font face="Arial" size="3" color="#4A2C1D">
+SweetCrumbs Bakery began in 2009 as a small family kitchen in Nairobi, driven by a love of traditional baking
+and a passion for sharing warmth with the community. What started with a single oven has grown into one of
+Nairobi's most loved artisan bakeries. Our mission is simple: to bake honest, wholesome, delicious food using
+the finest local ingredients, and to serve every customer with a smile.
+</font>
+</td>
+</tr>
+<tr>
+<td align="center">
+<br>
+<table cellpadding="15" cellspacing="10" border="1" align="center" bgcolor="#FDE8CE">
+<tr>
+<td align="center" width="200">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>15+</b></font><br>
+<font face="Arial" size="3" color="#4A2C1D">Years in Business</font>
+</td>
+<td align="center" width="200">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>120+</b></font><br>
+<font face="Arial" size="3" color="#4A2C1D">Products Available</font>
+</td>
+<td align="center" width="200">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>50,000+</b></font><br>
+<font face="Arial" size="3" color="#4A2C1D">Happy Customers</font>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- ============ 7. MENU SECTION ============ -->
+<a name="menu"></a>
+<table width="100%" cellpadding="25" cellspacing="0" border="0" bgcolor="#FDE8CE">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>Our Menu</b></font>
+<br><br>
+<table cellpadding="10" cellspacing="0" border="1" align="center" width="90%" bgcolor="#FFFFFF">
+<tr bgcolor="#7A3E1D">
+<td align="center" width="25%"><font color="#FFFFFF" face="Arial" size="3"><b>Item Name</b></font></td>
+<td align="center" width="35%"><font color="#FFFFFF" face="Arial" size="3"><b>Description</b></font></td>
+<td align="center" width="15%"><font color="#FFFFFF" face="Arial" size="3"><b>Price</b></font></td>
+<td align="center" width="25%"><font color="#FFFFFF" face="Arial" size="3"><b>Availability</b></font></td>
+</tr>
+<tr bgcolor="#FFF8F0">
+<td align="center"><font face="Arial" size="2">🥐 Croissant</font></td>
+<td align="center"><font face="Arial" size="2">Buttery, flaky French-style croissant baked fresh daily</font></td>
+<td align="center"><font face="Arial" size="2">KES 150</font></td>
+<td align="center"><font face="Arial" size="2" color="#1E7B34"><b>In Stock</b></font></td>
+</tr>
+<tr bgcolor="#FDE8CE">
+<td align="center"><font face="Arial" size="2">🍫 Chocolate Cake</font></td>
+<td align="center"><font face="Arial" size="2">Rich, moist double chocolate layer cake with ganache</font></td>
+<td align="center"><font face="Arial" size="2">KES 2,200</font></td>
+<td align="center"><font face="Arial" size="2" color="#1E7B34"><b>In Stock</b></font></td>
+</tr>
+<tr bgcolor="#FFF8F0">
+<td align="center"><font face="Arial" size="2">🌀 Cinnamon Roll</font></td>
+<td align="center"><font face="Arial" size="2">Soft roll swirled with cinnamon sugar and cream cheese icing</font></td>
+<td align="center"><font face="Arial" size="2">KES 200</font></td>
+<td align="center"><font face="Arial" size="2" color="#1E7B34"><b>In Stock</b></font></td>
+</tr>
+<tr bgcolor="#FDE8CE">
+<td align="center"><font face="Arial" size="2">🫐 Blueberry Muffin</font></td>
+<td align="center"><font face="Arial" size="2">Fluffy muffin bursting with fresh blueberries</font></td>
+<td align="center"><font face="Arial" size="2">KES 180</font></td>
+<td align="center"><font face="Arial" size="2" color="#1E7B34"><b>In Stock</b></font></td>
+</tr>
+<tr bgcolor="#FFF8F0">
+<td align="center"><font face="Arial" size="2">🍞 Sourdough Bread</font></td>
+<td align="center"><font face="Arial" size="2">Naturally leavened loaf with a crisp crust and chewy crumb</font></td>
+<td align="center"><font face="Arial" size="2">KES 350</font></td>
+<td align="center"><font face="Arial" size="2" color="#1E7B34"><b>In Stock</b></font></td>
+</tr>
+<tr bgcolor="#FDE8CE">
+<td align="center"><font face="Arial" size="2">🍩 Donut</font></td>
+<td align="center"><font face="Arial" size="2">Glazed ring donut, fried fresh every morning</font></td>
+<td align="center"><font face="Arial" size="2">KES 120</font></td>
+<td align="center"><font face="Arial" size="2" color="#B8860B"><b>Limited</b></font></td>
+</tr>
+<tr bgcolor="#FFF8F0">
+<td align="center"><font face="Arial" size="2">🍓 Fruit Tart</font></td>
+<td align="center"><font face="Arial" size="2">Crisp pastry shell with vanilla custard and fresh seasonal fruit</font></td>
+<td align="center"><font face="Arial" size="2">KES 450</font></td>
+<td align="center"><font face="Arial" size="2" color="#1E7B34"><b>In Stock</b></font></td>
+</tr>
+<tr bgcolor="#FDE8CE">
+<td align="center"><font face="Arial" size="2">🍪 Cookies</font></td>
+<td align="center"><font face="Arial" size="2">Classic chocolate chip cookies, crisp edges and soft centers</font></td>
+<td align="center"><font face="Arial" size="2">KES 100</font></td>
+<td align="center"><font face="Arial" size="2" color="#1E7B34"><b>In Stock</b></font></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- ============ 8. WEEKLY SPECIALS SECTION ============ -->
+<a name="specials"></a>
+<table width="100%" cellpadding="25" cellspacing="0" border="0" bgcolor="#FFF8F0">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>Weekly Specials</b></font>
+<br><br>
+<table cellpadding="15" cellspacing="15" border="0" align="center" width="90%">
+<tr>
+<td align="center" valign="top" width="33%" bgcolor="#F4C77B">
+<font face="Arial" size="4" color="#7A3E1D"><b>Monday Special</b></font><br><br>
+<font face="Arial" size="3" color="#4A2C1D">Buy 1 Loaf of Sourdough, Get 1 Free</font><br>
+<font face="Arial" size="3" color="#D94F30"><b>Save up to KES 350</b></font>
+</td>
+<td align="center" valign="top" width="33%" bgcolor="#F4C77B">
+<font face="Arial" size="4" color="#7A3E1D"><b>Wednesday Special</b></font><br><br>
+<font face="Arial" size="3" color="#4A2C1D">20% Off All Cupcakes & Cookies</font><br>
+<font face="Arial" size="3" color="#D94F30"><b>Save up to 20%</b></font>
+</td>
+<td align="center" valign="top" width="33%" bgcolor="#F4C77B">
+<font face="Arial" size="4" color="#7A3E1D"><b>Friday Special</b></font><br><br>
+<font face="Arial" size="3" color="#4A2C1D">Free Coffee with Any Cake Purchase</font><br>
+<font face="Arial" size="3" color="#D94F30"><b>Save KES 150</b></font>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- ============ 9. GALLERY SECTION ============ -->
+<a name="gallery"></a>
+<table width="100%" cellpadding="25" cellspacing="0" border="0" bgcolor="#FDE8CE">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>Gallery</b></font>
+<br><br>
+<table cellpadding="20" cellspacing="10" border="1" align="center" width="90%" bgcolor="#FFFFFF">
+<tr>
+<td align="center" width="16%"><font size="7">🥐</font><br><font face="Arial" size="2">Croissant</font></td>
+<td align="center" width="16%"><font size="7">🍞</font><br><font face="Arial" size="2">Bread</font></td>
+<td align="center" width="16%"><font size="7">🧁</font><br><font face="Arial" size="2">Cupcake</font></td>
+<td align="center" width="16%"><font size="7">🍩</font><br><font face="Arial" size="2">Donut</font></td>
+<td align="center" width="16%"><font size="7">🍪</font><br><font face="Arial" size="2">Cookie</font></td>
+<td align="center" width="16%"><font size="7">🎂</font><br><font face="Arial" size="2">Cake</font></td>
+</tr>
+<tr>
+<td align="center"><font size="7">🥯</font><br><font face="Arial" size="2">Bagel</font></td>
+<td align="center"><font size="7">🍰</font><br><font face="Arial" size="2">Slice Cake</font></td>
+<td align="center"><font size="7">🥧</font><br><font face="Arial" size="2">Pie</font></td>
+<td align="center"><font size="7">🍫</font><br><font face="Arial" size="2">Chocolate</font></td>
+<td align="center"><font size="7">🥖</font><br><font face="Arial" size="2">Baguette</font></td>
+<td align="center"><font size="7">🍓</font><br><font face="Arial" size="2">Fruit Tart</font></td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- ============ 10. TESTIMONIALS SECTION ============ -->
+<table width="100%" cellpadding="25" cellspacing="0" border="0" bgcolor="#FFF8F0">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>What Our Customers Say</b></font>
+<br><br>
+<table cellpadding="15" cellspacing="15" border="0" align="center" width="90%">
+<tr>
+<td align="center" valign="top" width="33%" bgcolor="#FDE8CE">
+<font face="Arial" size="3" color="#4A2C1D"><b>Wanjiru Kamau</b></font><br>
+<font color="#C1892F" size="4">★★★★★</font><br>
+<font face="Arial" size="2" color="#4A2C1D"><i>"The sourdough here is the best in Nairobi. I visit every weekend without fail."</i></font>
+</td>
+<td align="center" valign="top" width="33%" bgcolor="#FDE8CE">
+<font face="Arial" size="3" color="#4A2C1D"><b>Brian Otieno</b></font><br>
+<font color="#C1892F" size="4">★★★★★</font><br>
+<font face="Arial" size="2" color="#4A2C1D"><i>"Their chocolate cake made my daughter's birthday unforgettable. Highly recommend!"</i></font>
+</td>
+<td align="center" valign="top" width="33%" bgcolor="#FDE8CE">
+<font face="Arial" size="3" color="#4A2C1D"><b>Amina Hassan</b></font><br>
+<font color="#C1892F" size="4">★★★★☆</font><br>
+<font face="Arial" size="2" color="#4A2C1D"><i>"Friendly staff, fresh pastries, and great prices. A true neighborhood gem."</i></font>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- ============ 11. CONTACT SECTION ============ -->
+<a name="contact"></a>
+<table width="100%" cellpadding="25" cellspacing="0" border="0" bgcolor="#FDE8CE">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>Contact Us</b></font>
+<br><br>
+<font face="Arial" size="3" color="#4A2C1D">Have a question or want to place a custom order? Send us a message below or call us at +254 700 123 456.</font>
+<br><br>
+<table cellpadding="10" cellspacing="0" border="0" align="center" width="60%" bgcolor="#FFFFFF">
+<form action="#" method="post">
+<tr>
+<td align="right" width="30%"><font face="Arial" size="3">Full Name:</font></td>
+<td align="left"><input type="text" name="fullname" size="35" required></td>
+</tr>
+<tr>
+<td align="right"><font face="Arial" size="3">Email Address:</font></td>
+<td align="left"><input type="email" name="email" size="35" required></td>
+</tr>
+<tr>
+<td align="right"><font face="Arial" size="3">Phone Number:</font></td>
+<td align="left"><input type="tel" name="phone" size="35"></td>
+</tr>
+<tr>
+<td align="right"><font face="Arial" size="3">Inquiry Type:</font></td>
+<td align="left">
+<select name="inquiry_type">
+<option value="general">General Question</option>
+<option value="order">Custom Order</option>
+<option value="catering">Catering Request</option>
+<option value="feedback">Feedback</option>
+<option value="other">Other</option>
+</select>
+</td>
+</tr>
+<tr>
+<td align="right" valign="top"><font face="Arial" size="3">Message:</font></td>
+<td align="left"><textarea name="message" rows="5" cols="30"></textarea></td>
+</tr>
+<tr>
+<td align="right">&nbsp;</td>
+<td align="left">
+<input type="submit" value="Submit">
+&nbsp;
+<input type="reset" value="Reset">
+</td>
+</tr>
+</form>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- ============ 12. LOCATION SECTION ============ -->
+<table width="100%" cellpadding="25" cellspacing="0" border="0" bgcolor="#FFF8F0">
+<tr>
+<td align="center">
+<font face="Georgia, serif" size="6" color="#7A3E1D"><b>Find Us</b></font>
+<br><br>
+<table cellpadding="15" cellspacing="0" border="1" align="center" width="70%" bgcolor="#FDE8CE">
+<tr>
+<td align="center">
+<font face="Arial" size="3" color="#4A2C1D"><b>Physical Address:</b></font><br>
+<font face="Arial" size="3" color="#4A2C1D">SweetCrumbs Bakery, Kimathi Street, Nairobi, Kenya</font>
+<br><br>
+<font face="Arial" size="3" color="#4A2C1D"><b>Directions:</b></font><br>
+<font face="Arial" size="3" color="#4A2C1D">Located in Nairobi's Central Business District, two blocks from Kenyatta Avenue, next to Kimathi House.</font>
+<br><br>
+<font face="Arial" size="3"><a href="https://www.google.com/maps/search/?api=1&query=Kimathi+Street+Nairobi+Kenya">📍 View on Google Maps</a></font>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+<!-- ============ 13. FOOTER ============ -->
+<table width="100%" cellpadding="20" cellspacing="0" border="0" bgcolor="#4A2C1D">
+<tr>
+<td valign="top" width="25%">
+<font face="Arial" size="3" color="#FFFFFF"><b>Quick Links</b></font><br><br>
+<font face="Arial" size="2"><a href="#home"><font color="#F4C77B">Home</font></a></font><br>
+<font face="Arial" size="2"><a href="#about"><font color="#F4C77B">About</font></a></font><br>
+<font face="Arial" size="2"><a href="#menu"><font color="#F4C77B">Menu</font></a></font><br>
+<font face="Arial" size="2"><a href="#specials"><font color="#F4C77B">Specials</font></a></font><br>
+<font face="Arial" size="2"><a href="#gallery"><font color="#F4C77B">Gallery</font></a></font><br>
+<font face="Arial" size="2"><a href="#contact"><font color="#F4C77B">Contact</font></a></font>
+</td>
+<td valign="top" width="25%">
+<font face="Arial" size="3" color="#FFFFFF"><b>Popular Products</b></font><br><br>
+<font face="Arial" size="2" color="#F4C77B">🥐 Croissant</font><br>
+<font face="Arial" size="2" color="#F4C77B">🍫 Chocolate Cake</font><br>
+<font face="Arial" size="2" color="#F4C77B">🌀 Cinnamon Roll</font><br>
+<font face="Arial" size="2" color="#F4C77B">🍞 Sourdough Bread</font><br>
+<font face="Arial" size="2" color="#F4C77B">🍓 Fruit Tart</font>
+</td>
+<td valign="top" width="25%">
+<font face="Arial" size="3" color="#FFFFFF"><b>Business Hours</b></font><br><br>
+<font face="Arial" size="2" color="#F4C77B">Monday - Friday: 7:00 AM - 8:00 PM</font><br>
+<font face="Arial" size="2" color="#F4C77B">Saturday: 7:00 AM - 9:00 PM</font><br>
+<font face="Arial" size="2" color="#F4C77B">Sunday: 8:00 AM - 6:00 PM</font>
+</td>
+<td valign="top" width="25%">
+<font face="Arial" size="3" color="#FFFFFF"><b>Policies</b></font><br><br>
+<font face="Arial" size="2"><a href="#"><font color="#F4C77B">Privacy Policy</font></a></font><br>
+<font face="Arial" size="2"><a href="#"><font color="#F4C77B">Terms &amp; Conditions</font></a></font>
+</td>
+</tr>
+<tr>
+<td colspan="4" align="center">
+<hr>
+<font face="Arial" size="2" color="#FFFFFF">&copy; 2026 SweetCrumbs Bakery, Nairobi, Kenya. All Rights Reserved.</font>
+</td>
+</tr>
+</table>
+
+</body>
+</html>
